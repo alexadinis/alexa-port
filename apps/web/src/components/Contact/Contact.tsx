@@ -21,6 +21,10 @@ const SOCIAL_LINKS = [
     label: "Instagram",
     href: "https://www.instagram.com/alexandrabarbosa.pt/",
   },
+  {
+    label: "TikTok",
+    href: "https://www.tiktok.com/@alexandrabarbosa.p",
+  },
 ];
 
 const Contact = () => {
