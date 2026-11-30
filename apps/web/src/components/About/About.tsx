@@ -84,11 +84,11 @@ const About = () => {
               )}
             </p>
 
-            <div className="flex flex-wrap items-center gap-3">
+            <div className="about-actions flex w-full flex-wrap items-center">
               <a
                 href="/alexandra-barbosa-cv.pdf"
                 download
-                className="about-action-button about-action-button--red inline-flex items-center justify-center rounded-full border-2 px-6 py-4 text-base font-medium focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-red"
+                className="about-action-button about-action-button--red inline-flex items-center justify-center whitespace-nowrap rounded-full border-2 font-medium focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-red"
               >
                 {language === "pt" ? "descarregar CV" : "download CV"}
               </a>
@@ -96,7 +96,7 @@ const About = () => {
                 href="https://www.behance.net/alexadinis"
                 target="_blank"
                 rel="noreferrer"
-                className="about-action-button about-action-button--green inline-flex items-center justify-center rounded-full border-2 px-6 py-4 text-base font-medium focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#44985a]"
+                className="about-action-button about-action-button--green inline-flex items-center justify-center whitespace-nowrap rounded-full border-2 font-medium focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#44985a]"
               >
                 behance
               </a>
@@ -104,7 +104,7 @@ const About = () => {
                 href="https://www.linkedin.com/in/alexadinis"
                 target="_blank"
                 rel="noreferrer"
-                className="about-action-button about-action-button--blue inline-flex items-center justify-center rounded-full border-2 px-6 py-4 text-base font-medium focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#3476ee]"
+                className="about-action-button about-action-button--blue inline-flex items-center justify-center whitespace-nowrap rounded-full border-2 font-medium focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#3476ee]"
               >
                 linkedin
               </a>
@@ -112,9 +112,17 @@ const About = () => {
                 href="https://www.instagram.com/alexandrabarbosa.pt/"
                 target="_blank"
                 rel="noreferrer"
-                className="about-action-button about-action-button--pink inline-flex items-center justify-center rounded-full border-2 px-6 py-4 text-base font-medium focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-pink"
+                className="about-action-button about-action-button--pink inline-flex items-center justify-center whitespace-nowrap rounded-full border-2 font-medium focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-pink"
               >
                 instagram
+              </a>
+              <a
+                href="https://www.tiktok.com/@alexandrabarbosa.pt"
+                target="_blank"
+                rel="noreferrer"
+                className="about-action-button about-action-button--yellow inline-flex items-center justify-center whitespace-nowrap rounded-full border-2 font-medium focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-yellow"
+              >
+                tik tok
               </a>
             </div>
           </div>

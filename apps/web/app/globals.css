@@ -389,6 +389,30 @@ html {
   background-clip: text;
 }
 
+/* No computador, os botões encolhem com a coluna para caberem numa só linha. */
+.about-actions {
+  container-type: inline-size;
+  row-gap: 0.75rem;
+}
+
+.about-action-button {
+  font-size: 1rem;
+  padding: 1em 1.5em;
+  margin-inline-end: 0.75rem;
+}
+
+@media (min-width: 1024px) {
+  .about-action-button {
+    font-size: clamp(0.625rem, calc((94.4cqi - 1.5rem) / 38), 1rem);
+    padding: 1em 1.3em;
+    margin-inline-end: min(1.4cqi, 0.75rem);
+  }
+}
+
+.about-action-button:last-child {
+  margin-inline-end: 0;
+}
+
 .about-action-button {
   position: relative;
   isolation: isolate;
@@ -443,8 +467,14 @@ html {
   --about-button-accent: var(--color-pink);
 }
 
+.about-action-button--yellow {
+  --about-button-accent: var(--color-yellow);
+}
+
 .about-action-button--pink:hover,
-.about-action-button--pink:focus-visible {
+.about-action-button--pink:focus-visible,
+.about-action-button--yellow:hover,
+.about-action-button--yellow:focus-visible {
   color: var(--color-black);
 }
 
