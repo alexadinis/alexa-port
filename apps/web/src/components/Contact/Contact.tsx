@@ -23,7 +23,7 @@ const SOCIAL_LINKS = [
   },
   {
     label: "TikTok",
-    href: "https://www.tiktok.com/@alexandrabarbosa.p",
+    href: "https://www.tiktok.com/@alexandrabarbosa.pt",
   },
 ];
 
